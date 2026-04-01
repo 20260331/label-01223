@@ -141,7 +141,7 @@ int GameBoard::clearLines() {
                 board_[r] = board_[r - 1];
             }
             board_[0].fill(0);
-            row--; // 重新检查当前行
+            row++; // 抵消循环的--row，重新检查当前行（现在是原来的上一行）
         }
     }
     
