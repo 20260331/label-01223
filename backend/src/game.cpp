@@ -136,12 +136,11 @@ int GameBoard::clearLines() {
         
         if (full) {
             linesCleared++;
-            // 将上面的行下移
             for (int r = row; r > 0; --r) {
                 board_[r] = board_[r - 1];
             }
             board_[0].fill(0);
-            row--; // 重新检查当前行
+            row++;
         }
     }
     
